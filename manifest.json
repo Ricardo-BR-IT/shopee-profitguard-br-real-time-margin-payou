@@ -1,0 +1,28 @@
+{
+  "slug": "shopee-profitguard-br-real-time-margin-payou",
+  "name": "Shopee ProfitGuard BR: Real-Time Margin & Payout Auditor",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Financial Reconciliation & Margin Intelligence",
+  "pitch_summary": "Automates real-time net margin calculation by subtracting complex Shopee fee structures (14% commission + 6% FFG + R$ 3,00 fixed fee) from order payouts, while syncing kit SKU inventory levels via webhook triggers.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_net_order_margin",
+    "reconcile_payout_discrepancies",
+    "sync_kit_sku_inventory"
+  ],
+  "sample_payload": {
+    "order_sn": "240512ABC12345",
+    "item_price_brl": 150.0,
+    "is_frete_gratis_enabled": true,
+    "fixed_fee_per_item": 3.0,
+    "ads_spend_allocation": 12.5,
+    "cogs_per_unit": 65.0
+  },
+  "scopes": [
+    "shop",
+    "order",
+    "product",
+    "logistics"
+  ],
+  "payment_url": "https://buy.stripe.com/14A3cxdAt09I4y047V9N528"
+}
